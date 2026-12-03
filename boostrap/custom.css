@@ -45,7 +45,7 @@
   color: var(--textoPrincipal);
   background-color: var(--bordesHovers);
   border-radius: 20px;
-  border: 1px solid var(--tasa);
+  border: 1px solid var(--textoSecundario);
 }
 
 .avatar {
@@ -98,6 +98,8 @@
   flex-direction: column;
   align-items: center;
   justify-content: space-between;
+  border-radius: 30px;
+  border: 1px solid var(--bordesHovers);
 }
 
 .card-text{
