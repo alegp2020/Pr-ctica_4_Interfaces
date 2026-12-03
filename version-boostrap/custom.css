@@ -137,7 +137,6 @@ body{
   font-size: 1.8rem;
 }
 .notis {
-  background-color: var(--sidebar);
   color: var(--textoPrincipal);
 }
 
