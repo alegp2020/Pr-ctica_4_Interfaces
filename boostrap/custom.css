@@ -56,8 +56,26 @@
     background-color: green;
 }
 
-@media (min-width: 992px){
-    .sidebar{
+.progress{
+    background-color: var(--fondo);
+}
+.progress-1 {
+    width: 15.3%;
+    color: var(--textoPrincipal);
+}
+
+.progress-2 {
+    width: 13%;
+    color: var(--textoPrincipal);
+}
+
+.progress-3 {
+    width: 11.2%;
+    color: var(--textoPrincipal);
+}
+
+@media (min-width: 992px) {
+    .sidebar {
         height: 100vh;
     }
 }
