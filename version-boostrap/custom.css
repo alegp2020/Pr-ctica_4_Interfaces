@@ -12,12 +12,14 @@
   --textoSecundario: #b8b3d9;
 }
 
-body{
+body {
   font-family: 'Schibsted Grotesk', sans-serif;
 }
+
 .container-fluid {
   background-color: var(--fondo);
 }
+
 .titulo-Principal {
   color: var(--textoPrincipal);
 }
@@ -28,12 +30,12 @@ body{
   font-weight: 600;
 }
 
-.titulo-notis{
+.titulo-notis {
   font-size: 1.4rem;
   font-weight: 600;
 }
 
-.titulo-grafico{
+.titulo-grafico {
   font-size: 1.2rem;
 }
 
@@ -87,6 +89,7 @@ body{
 .progress {
   background-color: var(--fondo);
 }
+
 .progress-1 {
   width: 15.3%;
   color: var(--textoPrincipal);
@@ -127,17 +130,22 @@ body{
   font-size: 1rem;
   font-weight: 600;
 }
-.badge {
-  background-color: var(--alertaActiva);
-}
 
 .valor-alertas,
 .valor-exitos,
 .valor-alumnos {
   font-size: 1.8rem;
 }
+
 .notis {
   color: var(--textoPrincipal);
+}
+
+.card-notis .badge {
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  align-self: flex-start;
+  background-color: var(--alertaActiva);
 }
 
 @media (min-width: 992px) {
