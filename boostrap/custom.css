@@ -1,81 +1,124 @@
 :root {
-    --fondo: #05040F;
-    --sidebar: #120E36;
-    --tarjetas: #171244;
-    --bordesHovers: #3B2D8F;
-    --principal: #A77BFF;
-    --tasa: #2FF5D0;
-    --noti: #FFD166;
-    --alertaActiva: #FF5FBF;
-    --info: #8FB4FF;
-    --textoPrincipal: #F4F2FF;
-    --textoSecundario: #B8B3D9;
+  --fondo: #05040f;
+  --sidebar: #120e36;
+  --tarjetas: #171244;
+  --bordesHovers: #3b2d8f;
+  --principal: #a77bff;
+  --tasa: #2ff5d0;
+  --noti: #ffd166;
+  --alertaActiva: #ff5fbf;
+  --info: #8fb4ff;
+  --textoPrincipal: #f4f2ff;
+  --textoSecundario: #b8b3d9;
 }
 
+.container-fluid{
+    background-color: var(--fondo);
+}
+.titulo-Principal{
+    color: var(--textoPrincipal);
+}
+
+.titulo-central{
+    color: var(--textoPrincipal);
+}
 .icono {
-    width: 50px;
-    height: 50px;
+  width: 50px;
+  height: 50px;
 }
 
 .sidebar {
-    background-color: var(--sidebar);
-    color: var(--textoPrincipal);
+  background-color: var(--sidebar);
+  color: var(--textoPrincipal);
 }
 
 .nav-item {
-    list-style: none;
+  list-style: none;
 }
 
 .nav-link {
-    color: var(--textoSecundario);
-    text-decoration: none;
+  color: var(--textoSecundario);
+  text-decoration: none;
 }
 
 .nav-link:hover {
-    color: var(--textoPrincipal);
+  color: var(--textoPrincipal);
+  background-color: var(--bordesHovers);
+  border-radius: 20px;
+  border: 1px solid var(--tasa);
 }
 
 .avatar {
-    position: relative;
+  position: relative;
 }
 
 .avatar-img {
-    width: 60px;
-    height: 60px;
-    border-radius: 50px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50px;
 }
 
 .activo {
-    left: 40px;
-    top: 40px;
-    width: 15px;
-    height: 15px;
-    border-radius: 20px;
-    border: 1px solid white;
-    position: absolute;
-    background-color: green;
+  left: 40px;
+  top: 40px;
+  width: 15px;
+  height: 15px;
+  border-radius: 20px;
+  border: 1px solid white;
+  position: absolute;
+  background-color: green;
 }
 
-.progress{
-    background-color: var(--fondo);
+.progress {
+  background-color: var(--fondo);
 }
 .progress-1 {
-    width: 15.3%;
-    color: var(--textoPrincipal);
+  width: 15.3%;
+  color: var(--textoPrincipal);
+  background-color: var(--principal);
 }
 
 .progress-2 {
-    width: 13%;
-    color: var(--textoPrincipal);
+  width: 13%;
+  color: var(--textoPrincipal);
+  background-color: var(--principal);
 }
 
 .progress-3 {
-    width: 11.2%;
+  width: 11.2%;
+  color: var(--textoPrincipal);
+  background-color: var(--principal);
+}
+
+.card {
+  color: var(--textoPrincipal);
+  background-color: var(--tarjetas);
+  min-height: 148px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-text{
+    color: var(--textoSecundario);
+    font-size: 1.6rem;
+}
+
+.card-title{
+    font-size: 1.9rem;
+}
+.badge{
+    background-color: var(--alertaActiva);
+}
+
+.notis{
+    background-color: var(--fondo);
     color: var(--textoPrincipal);
 }
 
 @media (min-width: 992px) {
-    .sidebar {
-        height: 100vh;
-    }
+  .sidebar {
+    height: 100vh;
+  }
 }
