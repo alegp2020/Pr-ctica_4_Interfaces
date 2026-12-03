@@ -87,6 +87,7 @@ body {
 }
 
 .progress {
+  width: 100%;
   background-color: var(--fondo);
 }
 
@@ -104,6 +105,22 @@ body {
 
 .progress-3 {
   width: 11.2%;
+  color: var(--textoPrincipal);
+  background-color: var(--principal);
+}
+
+.progress-4 {
+  width: 8.4%;
+  color: var(--textoPrincipal);
+  background-color: var(--principal);
+}
+.progress-5 {
+  width: 7.1%;
+  color: var(--textoPrincipal);
+  background-color: var(--principal);
+}
+.progress-6 {
+  width: 6.2%;
   color: var(--textoPrincipal);
   background-color: var(--principal);
 }
