@@ -10,6 +10,12 @@
       integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3"
       crossorigin="anonymous"
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="custom.css" />
     <link rel="shortcut icon" href="favicon-pro.ico" type="image/x-icon" />
   </head>
@@ -50,7 +56,7 @@
         </h1>
         <div class="row g-3 mx-auto">
           <div class="col-12 col-lg-4">
-            <div class="card">
+            <div class="card tarjeta-alumnos">
               <div class="card-body d-flex flex-column gap-2">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -68,13 +74,13 @@
                   />
                 </svg>
                 <h5 class="card-title">Total Alumnos</h5>
-                <p class="card-text fw-bold">75.383</p>
+                <p class="card-text fw-bold valor-alumnos">75.383</p>
               </div>
             </div>
           </div>
 
           <div class="col-12 col-lg-4">
-            <div class="card">
+            <div class="card tarjeta-exitos">
               <div class="card-body d-flex flex-column gap-2">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -90,12 +96,12 @@
                   />
                 </svg>
                 <h5 class="card-title">Tasa de Éxito</h5>
-                <p class="card-text fw-bold">60,03%</p>
+                <p class="card-text fw-bold valor-exitos">60,03%</p>
               </div>
             </div>
           </div>
           <div class="col-12 col-lg-4">
-            <div class="card">
+            <div class="card tarjeta-alertas">
               <div class="card-body d-flex flex-column gap-2">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -113,8 +119,8 @@
                   />
                 </svg>
                 <h5 class="card-title">Alertas Activas</h5>
-                <div class="d-flex flex-direction-row gap-2 align-items-center">
-                  <p class="card-text fw-bold mb-0">50</p>
+                <div class="d-flex flex-row gap-2 align-items-center">
+                  <p class="card-text fw-bold mb-0 valor-alertas">50</p>
                   <span class="badge rounded-pill">Alertas Importantes</span>
                 </div>
               </div>
@@ -125,7 +131,7 @@
 
         <div class="card mt-3 mx-2">
           <div class="card-body d-flex flex-column gap-2">
-            <h2 class="h5 card-title">
+            <h2 class="h5 card-title titulo-grafico">
               Familias de FP con más alumnado en Galicia
             </h2>
             <p class="mb-1">Sanidad: 15,3%</p>
@@ -150,7 +156,7 @@
                 aria-label="Administración y gestión"
               ></div>
             </div>
-            <p class="mb-1">Informatica y comunicaciones: 11,2%</p>
+            <p class="mb-1">Informática y comunicaciones: 11,2%</p>
             <div class="progress mt-2">
               <div
                 class="progress-bar progress-bar-striped progress-bar-animated progress-3"
@@ -165,7 +171,59 @@
         </div>
       </main>
       <aside class="notis col-12 col-lg-2 p-2">
-        <h2>Notificaciones</h2>
+        <h2 class="titulo-notis">Notificaciones</h2>
+
+        <div class="cabecera">
+          <small>Notificaciones</small>
+          <h2 class="titulo-notis">Nuevas</h2>
+        </div>
+        <div class="card card-notis">
+          <div class="card-body d-flex flex-column gap-2">
+            <span class="badge rounded-pill">RÉCORD</span>
+            <div class="card-title">Nuevo récord en InnovaTech FP</div>
+            <div class="card-text">
+              1.140 estudiantes,240 docentes y 285 equipos de 55 centros
+              gallegos participan en la nueva edición.20 empresas proponen retos
+              reales.
+            </div>
+          </div>
+        </div>
+
+        <div class="card card-notis">
+          <div class="card-body d-flex flex-column gap-2">
+            <span class="badge rounded-pill">CRECIMIENTO</span>
+            <div class="card-title">La FP crece en Vigo</div>
+            <div class="card-text">
+              El área de Vigo alcanza 19.907 estudiantes matriculados en FP,un
+              6,53% más que el curso anterior
+            </div>
+          </div>
+        </div>
+
+        <div class="card card-notis">
+          <div class="card-body d-flex flex-column gap-2">
+            <span class="badge rounded-pill">INCIDENCIAS</span>
+            <div class="card-title">
+              Incidencias en el aula de Electricidad del IES ROU
+            </div>
+            <div class="card-text">
+              El centro de Teis seguía pendiente de resolver problemas de
+              certificación,conexión a Internet y equipamiento del aula
+              provisional.
+            </div>
+          </div>
+        </div>
+
+        <div class="card card-notis">
+          <div class="card-body d-flex flex-column gap-2">
+            <span class="badge rounded-pill">CONVOCACIÓNES</span>
+            <div class="card-title">GaliciaSkils 2027 ya esta convocado</div>
+            <div class="card-text">
+              La xunta publicó la convocatoria del noveno Campeonato Gallego de
+              Formación Profesional.
+            </div>
+          </div>
+        </div>
       </aside>
     </div>
     <script

@@ -12,16 +12,31 @@
   --textoSecundario: #b8b3d9;
 }
 
-.container-fluid{
-    background-color: var(--fondo);
+body{
+  font-family: 'Schibsted Grotesk', sans-serif;
 }
-.titulo-Principal{
-    color: var(--textoPrincipal);
+.container-fluid {
+  background-color: var(--fondo);
+}
+.titulo-Principal {
+  color: var(--textoPrincipal);
 }
 
-.titulo-central{
-    color: var(--textoPrincipal);
+.titulo-central {
+  color: var(--textoPrincipal);
+  font-size: 1.8rem;
+  font-weight: 600;
 }
+
+.titulo-notis{
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.titulo-grafico{
+  font-size: 1.2rem;
+}
+
 .icono {
   width: 50px;
   height: 50px;
@@ -102,23 +117,37 @@
   border: 1px solid var(--bordesHovers);
 }
 
-.card-text{
-    color: var(--textoSecundario);
-    font-size: 1.6rem;
+.card-text {
+  color: var(--textoSecundario);
+  font-size: 0.9rem;
+  line-height: 1.5;
 }
 
-.card-title{
-    font-size: 1.9rem;
+.card-title {
+  font-size: 1rem;
+  font-weight: 600;
 }
-.badge{
-    background-color: var(--alertaActiva);
-}
-
-.notis{
-    background-color: var(--fondo);
-    color: var(--textoPrincipal);
+.badge {
+  background-color: var(--alertaActiva);
 }
 
+.valor-alertas,
+.valor-exitos,
+.valor-alumnos {
+  font-size: 1.8rem;
+}
+.notis {
+  background-color: var(--fondo);
+  color: var(--textoPrincipal);
+}
+
+.card-notis{
+  min-height: auto;
+  align-items: stretch;
+  justify-content: flex-start;
+  border-radius: 15px;
+  padding: 5px;
+}
 @media (min-width: 992px) {
   .sidebar {
     height: 100vh;
