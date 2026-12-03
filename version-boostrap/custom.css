@@ -167,17 +167,21 @@ body {
   background-color: var(--alertaActiva);
 }
 
-.table {
-  border: 1px solid var(--bordesHovers);
+table {
+  margin-top: 35px;
+  margin-left: 5px;
+  width: 50%;
+  border-color: var(--bordesHovers);
   border-radius: 20px;
   overflow: hidden;
 }
 
-.table th,
-.table td {
+table th,
+table td {
+  padding: 10px;
   background-color: var(--tarjetas);
   color: var(--textoPrincipal);
-  border-color: var(--bordesHovers);
+  border: 1px solid var(--bordesHovers);
 }
 
 @media (min-width: 992px) {
