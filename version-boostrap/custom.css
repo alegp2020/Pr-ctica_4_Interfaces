@@ -114,11 +114,13 @@ body {
   color: var(--textoPrincipal);
   background-color: var(--principal);
 }
+
 .progress-5 {
   width: 7.1%;
   color: var(--textoPrincipal);
   background-color: var(--principal);
 }
+
 .progress-6 {
   width: 6.2%;
   color: var(--textoPrincipal);
@@ -163,6 +165,19 @@ body {
   padding: 4px 8px;
   align-self: flex-start;
   background-color: var(--alertaActiva);
+}
+
+.table {
+  border: 1px solid var(--bordesHovers);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.table th,
+.table td {
+  background-color: var(--tarjetas);
+  color: var(--textoPrincipal);
+  border-color: var(--bordesHovers);
 }
 
 @media (min-width: 992px) {
