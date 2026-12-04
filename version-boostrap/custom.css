@@ -189,11 +189,26 @@ body{
   font-size: 0.75rem;
   padding: 4px 8px;
   align-self: flex-start;
-  background-color: var(--alertaActiva);
 }
 
-.badge {
+.badge-uno{
+  background-color: var(--noti);
+  color: var(--fondo);
+}
+
+.badge-dos{
+  background-color: var(--tasa);
+  color: var(--fondo);
+}
+
+.badge-tres{
   background-color: var(--alertaActiva);
+  color: var(--fondo);
+}
+
+.badge-cuatro{
+  background-color: var(--info);
+  color: var(--fondo);
 }
 
 table {
