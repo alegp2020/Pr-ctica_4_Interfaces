@@ -211,6 +211,12 @@ body{
   color: var(--fondo);
 }
 
+.contenedor-entero{
+  background-color: var(--fondo);
+  color: var(--textoPrincipal);
+}
+
+
 table {
   margin-top: 35px;
   margin-left: 5px;
