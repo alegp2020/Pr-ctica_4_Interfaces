@@ -177,7 +177,7 @@ body {
 table {
   margin-top: 35px;
   margin-left: 5px;
-  width: 50%;
+  width: 100%;
   border-color: var(--bordesHovers);
   border-radius: 20px;
   overflow: hidden;
