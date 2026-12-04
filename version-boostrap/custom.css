@@ -12,7 +12,7 @@
   --textoSecundario: #b8b3d9;
 }
 
-body{
+body {
   font-family: "Schibsted Grotesk", sans-serif;
 }
 
@@ -48,12 +48,12 @@ body{
   border-radius: 50px;
 }
 
-.tarjeta-exitos .ic{
+.tarjeta-exitos .ic {
   background-color: var(--tasa);
   border-radius: 50px;
 }
 
-.tarjeta-alertas .ic{
+.tarjeta-alertas .ic {
   background-color: var(--alertaActiva);
   border-radius: 50px;
 }
@@ -169,15 +169,15 @@ body{
   font-size: 1.8rem;
 }
 
-.valor-alumnos{
+.valor-alumnos {
   color: var(--principal);
 }
 
-.valor-alertas{
+.valor-alertas {
   color: var(--alertaActiva);
 }
 
-.valor-exitos{
+.valor-exitos {
   color: var(--tasa);
 }
 
@@ -191,47 +191,54 @@ body{
   align-self: flex-start;
 }
 
-.badge-uno{
+.badge-uno {
   background-color: var(--noti);
   color: var(--fondo);
 }
 
-.badge-dos{
+.badge-dos {
   background-color: var(--tasa);
   color: var(--fondo);
 }
 
-.badge-tres{
+.badge-tres {
   background-color: var(--alertaActiva);
   color: var(--fondo);
 }
 
-.badge-cuatro{
+.badge-cuatro {
   background-color: var(--info);
   color: var(--fondo);
 }
 
-.contenedor-entero{
+.contenedor-entero {
   background-color: var(--fondo);
   color: var(--textoPrincipal);
 }
 
-
 table {
-  margin-top: 35px;
-  margin-left: 5px;
   width: 100%;
-  border-color: var(--bordesHovers);
   border-radius: 20px;
-  overflow: hidden;
+}
+.tabla {
+  border: 1px solid var(--bordesHovers);
+  background-color: var(--tarjetas);
+  margin: 10px;
+  padding: 20px;
+  border-radius: 20px;
 }
 
+.tabla .header h2{
+  color: var(--textoPrincipal);
+  font-size: 1.2rem;
+  font-weight: 600;
+}
 table th,
 table td {
   padding: 10px;
   background-color: var(--tarjetas);
   color: var(--textoPrincipal);
-  border: 1px solid var(--bordesHovers);
+  border-bottom: 1px solid var(--bordesHovers);
 }
 
 @media (min-width: 992px) {

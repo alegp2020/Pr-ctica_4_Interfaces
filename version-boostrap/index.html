@@ -23,7 +23,9 @@
   <body class="contenedor-entero">
     <div class="container-fluid p-0">
       <div class="row g-0 min-vh-100">
-        <aside class="sidebar p-3 d-flex flex-column col-12 col-lg-2 sticky-lg-top">
+        <aside
+          class="sidebar p-3 d-flex flex-column col-12 col-lg-2 sticky-lg-top"
+        >
           <div class="d-flex align-items-center">
             <img class="icono" src="noctaula-sidebar-pro.svg" alt="icono" />
             <h2 class="titulo-Principal ms-2">octAula</h2>
@@ -202,42 +204,49 @@
               </div>
             </div>
           </div>
-          <table>
-            <thead>
-              <tr>
-                <th scope="col">Provincia</th>
-                <th scope="col">Centros FP</th>
-                <th scope="col">Familias FP</th>
-                <th scope="col">Alumnado</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>A Coruña</td>
-                <td>45</td>
-                <td>23</td>
-                <td>28.114</td>
-              </tr>
-              <tr>
-                <td>Pontevedra</td>
-                <td>42</td>
-                <td>22</td>
-                <td>27.935</td>
-              </tr>
-              <tr>
-                <td>Lugo</td>
-                <td>18</td>
-                <td>17</td>
-                <td>10.465</td>
-              </tr>
-              <tr>
-                <td>Ourense</td>
-                <td>16</td>
-                <td>16</td>
-                <td>8.872</td>
-              </tr>
-            </tbody>
-          </table>
+          <section class="tabla">
+            <div class="header d-flex justify-content-center mt-2">
+              <h2>Alumnos por provincias</h2>
+            </div>
+            <div>
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Provincia</th>
+                    <th scope="col">Centros FP</th>
+                    <th scope="col">Familias FP</th>
+                    <th scope="col">Alumnado</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>A Coruña</td>
+                    <td>45</td>
+                    <td>23</td>
+                    <td>28.114</td>
+                  </tr>
+                  <tr>
+                    <td>Pontevedra</td>
+                    <td>42</td>
+                    <td>22</td>
+                    <td>27.935</td>
+                  </tr>
+                  <tr>
+                    <td>Lugo</td>
+                    <td>18</td>
+                    <td>17</td>
+                    <td>10.465</td>
+                  </tr>
+                  <tr>
+                    <td>Ourense</td>
+                    <td>16</td>
+                    <td>16</td>
+                    <td>8.872</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
         </main>
         <aside class="notis col-12 col-lg-2 p-2">
           <div class="card card-notis">
