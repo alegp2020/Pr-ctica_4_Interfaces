@@ -21,323 +21,331 @@
   </head>
 
   <body>
-    <div class="container-fluid p-0 row g-0 flex-column flex-lg-row">
-      <aside class="sidebar text-white p-3 d-flex flex-column col-12 col-lg-2">
-        <div class="d-flex align-items-center">
-          <img class="icono" src="noctaula-sidebar-pro.svg" alt="icono" />
-          <h2 class="titulo-Principal ms-2">octAula</h2>
-        </div>
-        <hr />
-        <nav class="navbar mt-3">
-          <ul class="d-flex flex-column gap-2">
-            <li class="nav-item">
-              <a class="nav-link" href="#">Sobre FP</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">Qué estudiar</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">Cómo,cúando y dónde estudiar</a>
-            </li>
-          </ul>
-        </nav>
-        <div class="avatar d-flex flex-row align-items-center mt-auto">
-          <img class="avatar-img" src="https://github.com/mdo.png" alt="mdo" />
-          <span class="activo"></span>
-          <div class="d-flex flex-column">
-            <h5 class="ms-2">Eduardo Pérez</h5>
-            <small class="ms-2 text-success">Conectado</small>
+    <div class="container-fluid p-0">
+      <div class="row min-vh-100">
+        <aside
+          class="sidebar text-white p-3 d-flex flex-column col-12 col-lg-2"
+        >
+          <div class="d-flex align-items-center">
+            <img class="icono" src="noctaula-sidebar-pro.svg" alt="icono" />
+            <h2 class="titulo-Principal ms-2">octAula</h2>
           </div>
-        </div>
-      </aside>
+          <hr />
+          <nav class="navbar mt-3">
+            <ul class="d-flex flex-column gap-2">
+              <li class="nav-item">
+                <a class="nav-link" href="#">Sobre FP</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Qué estudiar</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Cómo,cúando y dónde estudiar</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="avatar d-flex flex-row align-items-center mt-auto">
+            <img
+              class="avatar-img"
+              src="https://github.com/mdo.png"
+              alt="mdo"
+            />
+            <span class="activo"></span>
+            <div class="d-flex flex-column">
+              <h5 class="ms-2">Eduardo Pérez</h5>
+              <small class="ms-2 text-success">Conectado</small>
+            </div>
+          </div>
+        </aside>
 
-      <main class="contenido-principal col-12 col-lg-8">
-        <h1 class="titulo-central mt-2 d-flex justify-content-center">
-          Panel de Control Central
-        </h1>
-        <div class="row g-3 mx-auto">
-          <div class="col-12 col-lg-4">
-            <div class="card tarjeta-alumnos">
-              <div class="card-body d-flex flex-column gap-2">
-                <div class="ic d-flex justify-content-center p-2">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="30"
-                    height="30"
-                    fill="currentColor"
-                    class="bi bi-person-bounding-box"
-                    viewBox="0 0 16 16"
-                  >
-                    <path
-                      d="M1.5 1a.5.5 0 0 0-.5.5v3a.5.5 0 0 1-1 0v-3A1.5 1.5 0 0 1 1.5 0h3a.5.5 0 0 1 0 1zM11 .5a.5.5 0 0 1 .5-.5h3A1.5 1.5 0 0 1 16 1.5v3a.5.5 0 0 1-1 0v-3a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 1-.5-.5M.5 11a.5.5 0 0 1 .5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 1 0 1h-3A1.5 1.5 0 0 1 0 14.5v-3a.5.5 0 0 1 .5-.5m15 0a.5.5 0 0 1 .5.5v3a1.5 1.5 0 0 1-1.5 1.5h-3a.5.5 0 0 1 0-1h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 1 .5-.5"
-                    />
-                    <path
-                      d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm8-9a3 3 0 1 1-6 0 3 3 0 0 1 6 0"
-                    />
-                  </svg>
+        <main class="contenido-principal col-12 col-lg-8">
+          <h1 class="titulo-central mt-2 d-flex justify-content-center">
+            Panel de Control Central
+          </h1>
+          <div class="row g-3 mx-auto">
+            <div class="col-12 col-lg-4">
+              <div class="card tarjeta-alumnos">
+                <div class="card-body d-flex flex-column gap-2">
+                  <div class="ic d-flex justify-content-center p-2">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="30"
+                      height="30"
+                      fill="currentColor"
+                      class="bi bi-person-bounding-box"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M1.5 1a.5.5 0 0 0-.5.5v3a.5.5 0 0 1-1 0v-3A1.5 1.5 0 0 1 1.5 0h3a.5.5 0 0 1 0 1zM11 .5a.5.5 0 0 1 .5-.5h3A1.5 1.5 0 0 1 16 1.5v3a.5.5 0 0 1-1 0v-3a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 1-.5-.5M.5 11a.5.5 0 0 1 .5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 1 0 1h-3A1.5 1.5 0 0 1 0 14.5v-3a.5.5 0 0 1 .5-.5m15 0a.5.5 0 0 1 .5.5v3a1.5 1.5 0 0 1-1.5 1.5h-3a.5.5 0 0 1 0-1h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 1 .5-.5"
+                      />
+                      <path
+                        d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm8-9a3 3 0 1 1-6 0 3 3 0 0 1 6 0"
+                      />
+                    </svg>
+                  </div>
+                  <h5 class="card-title">Total Alumnos</h5>
+                  <p class="card-text fw-bold valor-alumnos">75.383</p>
                 </div>
-                <h5 class="card-title">Total Alumnos</h5>
-                <p class="card-text fw-bold valor-alumnos">75.383</p>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-4">
+              <div class="card tarjeta-exitos">
+                <div class="card-body d-flex flex-column gap-2">
+                  <div class="ic d-flex justify-content-center p-2">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="30"
+                      height="30"
+                      fill="currentColor"
+                      class="bi bi-graph-up-arrow"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        d="M0 0h1v15h15v1H0zm10 3.5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0V4.9l-3.613 4.417a.5.5 0 0 1-.74.037L7.06 6.767l-3.656 5.027a.5.5 0 0 1-.808-.588l4-5.5a.5.5 0 0 1 .758-.06l2.609 2.61L13.445 4H10.5a.5.5 0 0 1-.5-.5"
+                      />
+                    </svg>
+                  </div>
+                  <h5 class="card-title">Tasa de Éxito</h5>
+                  <p class="card-text fw-bold valor-exitos">60,03%</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-lg-4">
+              <div class="card tarjeta-alertas">
+                <div class="card-body d-flex flex-column gap-2">
+                  <div class="ic d-flex justify-content-center p-2">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="30"
+                      height="30"
+                      fill="currentColor"
+                      class="bi bi-exclamation-diamond"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M6.95.435c.58-.58 1.52-.58 2.1 0l6.515 6.516c.58.58.58 1.519 0 2.098L9.05 15.565c-.58.58-1.519.58-2.098 0L.435 9.05a1.48 1.48 0 0 1 0-2.098zm1.4.7a.495.495 0 0 0-.7 0L1.134 7.65a.495.495 0 0 0 0 .7l6.516 6.516a.495.495 0 0 0 .7 0l6.516-6.516a.495.495 0 0 0 0-.7L8.35 1.134z"
+                      />
+                      <path
+                        d="M7.002 11a1 1 0 1 1 2 0 1 1 0 0 1-2 0M7.1 4.995a.905.905 0 1 1 1.8 0l-.35 3.507a.552.552 0 0 1-1.1 0z"
+                      />
+                    </svg>
+                  </div>
+                  <h5 class="card-title">Alertas Activas</h5>
+                  <div class="d-flex flex-row gap-2 align-items-center">
+                    <p class="card-text fw-bold mb-0 valor-alertas">50</p>
+                    <span class="badge rounded-pill">Alertas Importantes</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="centros"></div>
+          </div>
+
+          <div class="card mt-3 mx-2">
+            <div class="card-body d-flex flex-column gap-2">
+              <h2 class="h5 card-title titulo-grafico">
+                Familias de FP con más alumnado en Galicia
+              </h2>
+              <p class="mb-1">Sanidad: 15,3%</p>
+              <div class="progress">
+                <div
+                  class="progress-bar progress-1"
+                  role="progressbar"
+                  aria-valuenow="15.3"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="Sanidad"
+                ></div>
+              </div>
+              <p class="mb-1">Administración y gestión: 13%</p>
+              <div class="progress mt-2">
+                <div
+                  class="progress-bar progress-2"
+                  role="progressbar"
+                  aria-valuenow="13"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="Administración y gestión"
+                ></div>
+              </div>
+              <p class="mb-1">Informática y comunicaciones: 11,2%</p>
+              <div class="progress mt-2">
+                <div
+                  class="progress-bar progress-3"
+                  role="progressbar"
+                  aria-valuenow="11.2"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="Informatica y comunicaciones"
+                ></div>
+              </div>
+              <p class="mb-1">Electricidad y electrónica: 8,4%</p>
+              <div class="progress mt-2">
+                <div
+                  class="progress-bar progress-4"
+                  role="progressbar"
+                  aria-valuenow="8.4"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="Electricidad y electrónica"
+                ></div>
+              </div>
+              <p class="mb-1">Mantenimiento de vehículos: 7,1%</p>
+              <div class="progress mt-2">
+                <div
+                  class="progress-bar progress-5"
+                  role="progressbar"
+                  aria-valuenow="7.1"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="Electricidad y electrónica"
+                ></div>
               </div>
             </div>
           </div>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Provincia</th>
+                <th scope="col">Centros FP</th>
+                <th scope="col">Familias FP</th>
+                <th scope="col">Alumnado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>A Coruña</td>
+                <td>45</td>
+                <td>23</td>
+                <td>28.114</td>
+              </tr>
+              <tr>
+                <td>Pontevedra</td>
+                <td>42</td>
+                <td>22</td>
+                <td>27.935</td>
+              </tr>
+              <tr>
+                <td>Lugo</td>
+                <td>18</td>
+                <td>17</td>
+                <td>10.465</td>
+              </tr>
+              <tr>
+                <td>Ourense</td>
+                <td>16</td>
+                <td>16</td>
+                <td>8.872</td>
+              </tr>
+            </tbody>
+          </table>
+        </main>
+        <aside class="notis col-12 col-lg-2 p-2">
+          <div class="card card-notis">
+            <h2 class="titulo-notis mt-2">Notificaciones</h2>
 
-          <div class="col-12 col-lg-4">
-            <div class="card tarjeta-exitos">
-              <div class="card-body d-flex flex-column gap-2">
-                <div class="ic d-flex justify-content-center p-2">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="30"
-                    height="30"
-                    fill="currentColor"
-                    class="bi bi-graph-up-arrow"
-                    viewBox="0 0 16 16"
-                  >
-                    <path
-                      fill-rule="evenodd"
-                      d="M0 0h1v15h15v1H0zm10 3.5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0V4.9l-3.613 4.417a.5.5 0 0 1-.74.037L7.06 6.767l-3.656 5.027a.5.5 0 0 1-.808-.588l4-5.5a.5.5 0 0 1 .758-.06l2.609 2.61L13.445 4H10.5a.5.5 0 0 1-.5-.5"
-                    />
-                  </svg>
-                </div>
-                <h5 class="card-title">Tasa de Éxito</h5>
-                <p class="card-text fw-bold valor-exitos">60,03%</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-12 col-lg-4">
-            <div class="card tarjeta-alertas">
-              <div class="card-body d-flex flex-column gap-2">
-                <div class="ic d-flex justify-content-center p-2">
-                  <svg
+            <div class="card-body d-flex flex-column gap-3">
+              <span class="badge rounded-pill">RÉCORD</span>
+              <div class="d-flex align-items-center gap-2">
+                <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="30"
                   height="30"
                   fill="currentColor"
-                  class="bi bi-exclamation-diamond"
+                  class="bi bi-award"
                   viewBox="0 0 16 16"
                 >
                   <path
-                    d="M6.95.435c.58-.58 1.52-.58 2.1 0l6.515 6.516c.58.58.58 1.519 0 2.098L9.05 15.565c-.58.58-1.519.58-2.098 0L.435 9.05a1.48 1.48 0 0 1 0-2.098zm1.4.7a.495.495 0 0 0-.7 0L1.134 7.65a.495.495 0 0 0 0 .7l6.516 6.516a.495.495 0 0 0 .7 0l6.516-6.516a.495.495 0 0 0 0-.7L8.35 1.134z"
+                    d="M9.669.864 8 0 6.331.864l-1.858.282-.842 1.68-1.337 1.32L2.6 6l-.306 1.854 1.337 1.32.842 1.68 1.858.282L8 12l1.669-.864 1.858-.282.842-1.68 1.337-1.32L13.4 6l.306-1.854-1.337-1.32-.842-1.68zm1.196 1.193.684 1.365 1.086 1.072L12.387 6l.248 1.506-1.086 1.072-.684 1.365-1.51.229L8 10.874l-1.355-.702-1.51-.229-.684-1.365-1.086-1.072L3.614 6l-.25-1.506 1.087-1.072.684-1.365 1.51-.229L8 1.126l1.356.702z"
                   />
                   <path
-                    d="M7.002 11a1 1 0 1 1 2 0 1 1 0 0 1-2 0M7.1 4.995a.905.905 0 1 1 1.8 0l-.35 3.507a.552.552 0 0 1-1.1 0z"
+                    d="M4 11.794V16l4-1 4 1v-4.206l-2.018.306L8 13.126 6.018 12.1z"
                   />
                 </svg>
+                <div class="card-title">récord en InnovaTech FP</div>
+              </div>
+              <div class="card-text">
+                1.140 estudiantes,240 docentes y 285 equipos de 55 centros
+                gallegos participan en la nueva edición.20 empresas proponen
+                retos reales.
+              </div>
+              <span class="badge rounded-pill">CRECIMIENTO</span>
+              <div class="d-flex align-items-center gap-3">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="30"
+                  height="30"
+                  fill="currentColor"
+                  class="bi bi-graph-up-arrow"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M0 0h1v15h15v1H0zm10 3.5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0V4.9l-3.613 4.417a.5.5 0 0 1-.74.037L7.06 6.767l-3.656 5.027a.5.5 0 0 1-.808-.588l4-5.5a.5.5 0 0 1 .758-.06l2.609 2.61L13.445 4H10.5a.5.5 0 0 1-.5-.5"
+                  />
+                </svg>
+                <div class="card-title">Crece la FP en Vigo</div>
+              </div>
+              <div class="card-text">
+                El área de Vigo alcanza 19.907 estudiantes matriculados en FP,un
+                6,53% más que el curso anterior
+              </div>
+              <span class="badge rounded-pill">INCIDENCIAS</span>
+              <div class="d-flex align-items-center gap-3">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="30"
+                  height="30"
+                  fill="currentColor"
+                  class="bi bi-buildings"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M14.763.075A.5.5 0 0 1 15 .5v15a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5V14h-1v1.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V10a.5.5 0 0 1 .342-.474L6 7.64V4.5a.5.5 0 0 1 .276-.447l8-4a.5.5 0 0 1 .487.022M6 8.694 1 10.36V15h5zM7 15h2v-1.5a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5V15h2V1.309l-7 3.5z"
+                  />
+                  <path
+                    d="M2 11h1v1H2zm2 0h1v1H4zm-2 2h1v1H2zm2 0h1v1H4zm4-4h1v1H8zm2 0h1v1h-1zm-2 2h1v1H8zm2 0h1v1h-1zm2-2h1v1h-1zm0 2h1v1h-1zM8 7h1v1H8zm2 0h1v1h-1zm2 0h1v1h-1zM8 5h1v1H8zm2 0h1v1h-1zm2 0h1v1h-1zm0-2h1v1h-1z"
+                  />
+                </svg>
+                <div class="card-title">
+                  Incidencias en el aula de Electricidad
                 </div>
-                <h5 class="card-title">Alertas Activas</h5>
-                <div class="d-flex flex-row gap-2 align-items-center">
-                  <p class="card-text fw-bold mb-0 valor-alertas">50</p>
-                  <span class="badge rounded-pill">Alertas Importantes</span>
-                </div>
+              </div>
+
+              <div class="card-text">
+                El centro de Teis seguía pendiente de resolver problemas de
+                certificación,conexión a Internet y equipamiento del aula
+                provisional.
+              </div>
+              <span class="badge rounded-pill">CONVOCACIÓNES</span>
+              <div class="d-flex align-items-center gap-3">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="30"
+                  height="30"
+                  fill="currentColor"
+                  class="bi bi-clipboard2"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M3.5 2a.5.5 0 0 0-.5.5v12a.5.5 0 0 0 .5.5h9a.5.5 0 0 0 .5-.5v-12a.5.5 0 0 0-.5-.5H12a.5.5 0 0 1 0-1h.5A1.5 1.5 0 0 1 14 2.5v12a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 14.5v-12A1.5 1.5 0 0 1 3.5 1H4a.5.5 0 0 1 0 1z"
+                  />
+                  <path
+                    d="M10 .5a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5.5.5 0 0 1-.5.5.5.5 0 0 0-.5.5V2a.5.5 0 0 0 .5.5h5A.5.5 0 0 0 11 2v-.5a.5.5 0 0 0-.5-.5.5.5 0 0 1-.5-.5"
+                  />
+                </svg>
+                <div class="card-title">GaliciaSkils 2027 convocado</div>
+              </div>
+              <div class="card-text">
+                La xunta publicó la convocatoria del noveno Campeonato Gallego
+                de Formación Profesional.
               </div>
             </div>
           </div>
-          <div class="centros"></div>
-        </div>
-
-        <div class="card mt-3 mx-2">
-          <div class="card-body d-flex flex-column gap-2">
-            <h2 class="h5 card-title titulo-grafico">
-              Familias de FP con más alumnado en Galicia
-            </h2>
-            <p class="mb-1">Sanidad: 15,3%</p>
-            <div class="progress">
-              <div
-                class="progress-bar progress-1"
-                role="progressbar"
-                aria-valuenow="15.3"
-                aria-valuemin="0"
-                aria-valuemax="100"
-                aria-label="Sanidad"
-              ></div>
-            </div>
-            <p class="mb-1">Administración y gestión: 13%</p>
-            <div class="progress mt-2">
-              <div
-                class="progress-bar progress-2"
-                role="progressbar"
-                aria-valuenow="13"
-                aria-valuemin="0"
-                aria-valuemax="100"
-                aria-label="Administración y gestión"
-              ></div>
-            </div>
-            <p class="mb-1">Informática y comunicaciones: 11,2%</p>
-            <div class="progress mt-2">
-              <div
-                class="progress-bar progress-3"
-                role="progressbar"
-                aria-valuenow="11.2"
-                aria-valuemin="0"
-                aria-valuemax="100"
-                aria-label="Informatica y comunicaciones"
-              ></div>
-            </div>
-            <p class="mb-1">Electricidad y electrónica: 8,4%</p>
-            <div class="progress mt-2">
-              <div
-                class="progress-bar progress-4"
-                role="progressbar"
-                aria-valuenow="8.4"
-                aria-valuemin="0"
-                aria-valuemax="100"
-                aria-label="Electricidad y electrónica"
-              ></div>
-            </div>
-            <p class="mb-1">Mantenimiento de vehículos: 7,1%</p>
-            <div class="progress mt-2">
-              <div
-                class="progress-bar progress-5"
-                role="progressbar"
-                aria-valuenow="7.1"
-                aria-valuemin="0"
-                aria-valuemax="100"
-                aria-label="Electricidad y electrónica"
-              ></div>
-            </div>
-          </div>
-        </div>
-        <table>
-          <thead>
-            <tr>
-              <th scope="col">Provincia</th>
-              <th scope="col">Centros FP</th>
-              <th scope="col">Familias FP</th>
-              <th scope="col">Alumnado</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>A Coruña</td>
-              <td>45</td>
-              <td>23</td>
-              <td>28.114</td>
-            </tr>
-            <tr>
-              <td>Pontevedra</td>
-              <td>42</td>
-              <td>22</td>
-              <td>27.935</td>
-            </tr>
-            <tr>
-              <td>Lugo</td>
-              <td>18</td>
-              <td>17</td>
-              <td>10.465</td>
-            </tr>
-            <tr>
-              <td>Ourense</td>
-              <td>16</td>
-              <td>16</td>
-              <td>8.872</td>
-            </tr>
-          </tbody>
-        </table>
-      </main>
-      <aside class="notis col-12 col-lg-2 p-2">
-        <div class="card card-notis">
-          <h2 class="titulo-notis mt-2">Notificaciones</h2>
-
-          <div class="card-body d-flex flex-column gap-3">
-            <span class="badge rounded-pill">RÉCORD</span>
-            <div class="d-flex align-items-center gap-2">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="30"
-                height="30"
-                fill="currentColor"
-                class="bi bi-award"
-                viewBox="0 0 16 16"
-              >
-                <path
-                  d="M9.669.864 8 0 6.331.864l-1.858.282-.842 1.68-1.337 1.32L2.6 6l-.306 1.854 1.337 1.32.842 1.68 1.858.282L8 12l1.669-.864 1.858-.282.842-1.68 1.337-1.32L13.4 6l.306-1.854-1.337-1.32-.842-1.68zm1.196 1.193.684 1.365 1.086 1.072L12.387 6l.248 1.506-1.086 1.072-.684 1.365-1.51.229L8 10.874l-1.355-.702-1.51-.229-.684-1.365-1.086-1.072L3.614 6l-.25-1.506 1.087-1.072.684-1.365 1.51-.229L8 1.126l1.356.702z"
-                />
-                <path
-                  d="M4 11.794V16l4-1 4 1v-4.206l-2.018.306L8 13.126 6.018 12.1z"
-                />
-              </svg>
-              <div class="card-title">récord en InnovaTech FP</div>
-            </div>
-            <div class="card-text">
-              1.140 estudiantes,240 docentes y 285 equipos de 55 centros
-              gallegos participan en la nueva edición.20 empresas proponen retos
-              reales.
-            </div>
-            <span class="badge rounded-pill">CRECIMIENTO</span>
-            <div class="d-flex align-items-center gap-3">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="30"
-                height="30"
-                fill="currentColor"
-                class="bi bi-graph-up-arrow"
-                viewBox="0 0 16 16"
-              >
-                <path
-                  fill-rule="evenodd"
-                  d="M0 0h1v15h15v1H0zm10 3.5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0V4.9l-3.613 4.417a.5.5 0 0 1-.74.037L7.06 6.767l-3.656 5.027a.5.5 0 0 1-.808-.588l4-5.5a.5.5 0 0 1 .758-.06l2.609 2.61L13.445 4H10.5a.5.5 0 0 1-.5-.5"
-                />
-              </svg>
-              <div class="card-title">Crece la FP en Vigo</div>
-            </div>
-            <div class="card-text">
-              El área de Vigo alcanza 19.907 estudiantes matriculados en FP,un
-              6,53% más que el curso anterior
-            </div>
-            <span class="badge rounded-pill">INCIDENCIAS</span>
-            <div class="d-flex align-items-center gap-3">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="30"
-                height="30"
-                fill="currentColor"
-                class="bi bi-buildings"
-                viewBox="0 0 16 16"
-              >
-                <path
-                  d="M14.763.075A.5.5 0 0 1 15 .5v15a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5V14h-1v1.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V10a.5.5 0 0 1 .342-.474L6 7.64V4.5a.5.5 0 0 1 .276-.447l8-4a.5.5 0 0 1 .487.022M6 8.694 1 10.36V15h5zM7 15h2v-1.5a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5V15h2V1.309l-7 3.5z"
-                />
-                <path
-                  d="M2 11h1v1H2zm2 0h1v1H4zm-2 2h1v1H2zm2 0h1v1H4zm4-4h1v1H8zm2 0h1v1h-1zm-2 2h1v1H8zm2 0h1v1h-1zm2-2h1v1h-1zm0 2h1v1h-1zM8 7h1v1H8zm2 0h1v1h-1zm2 0h1v1h-1zM8 5h1v1H8zm2 0h1v1h-1zm2 0h1v1h-1zm0-2h1v1h-1z"
-                />
-              </svg>
-              <div class="card-title">
-                Incidencias en el aula de Electricidad
-              </div>
-            </div>
-
-            <div class="card-text">
-              El centro de Teis seguía pendiente de resolver problemas de
-              certificación,conexión a Internet y equipamiento del aula
-              provisional.
-            </div>
-            <span class="badge rounded-pill">CONVOCACIÓNES</span>
-            <div class="d-flex align-items-center gap-3">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="30"
-                height="30"
-                fill="currentColor"
-                class="bi bi-clipboard2"
-                viewBox="0 0 16 16"
-              >
-                <path
-                  d="M3.5 2a.5.5 0 0 0-.5.5v12a.5.5 0 0 0 .5.5h9a.5.5 0 0 0 .5-.5v-12a.5.5 0 0 0-.5-.5H12a.5.5 0 0 1 0-1h.5A1.5 1.5 0 0 1 14 2.5v12a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 14.5v-12A1.5 1.5 0 0 1 3.5 1H4a.5.5 0 0 1 0 1z"
-                />
-                <path
-                  d="M10 .5a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5.5.5 0 0 1-.5.5.5.5 0 0 0-.5.5V2a.5.5 0 0 0 .5.5h5A.5.5 0 0 0 11 2v-.5a.5.5 0 0 0-.5-.5.5.5 0 0 1-.5-.5"
-                />
-              </svg>
-              <div class="card-title">GaliciaSkils 2027 convocado</div>
-            </div>
-            <div class="card-text">
-              La xunta publicó la convocatoria del noveno Campeonato Gallego de
-              Formación Profesional.
-            </div>
-          </div>
-        </div>
-      </aside>
+        </aside>
+      </div>
     </div>
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
