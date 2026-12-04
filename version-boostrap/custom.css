@@ -191,26 +191,6 @@ body {
   align-self: flex-start;
 }
 
-.badge-uno {
-  background-color: var(--noti);
-  color: var(--fondo);
-}
-
-.badge-dos {
-  background-color: var(--tasa);
-  color: var(--fondo);
-}
-
-.badge-tres {
-  background-color: var(--alertaActiva);
-  color: var(--fondo);
-}
-
-.badge-cuatro {
-  background-color: var(--info);
-  color: var(--fondo);
-}
-
 .contenedor-entero {
   background-color: var(--fondo);
   color: var(--textoPrincipal);
