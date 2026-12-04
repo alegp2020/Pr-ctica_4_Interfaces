@@ -169,6 +169,18 @@ body{
   font-size: 1.8rem;
 }
 
+.valor-alumnos{
+  color: var(--principal);
+}
+
+.valor-alertas{
+  color: var(--alertaActiva);
+}
+
+.valor-exitos{
+  color: var(--tasa);
+}
+
 .notis {
   color: var(--textoPrincipal);
 }
