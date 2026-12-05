@@ -189,36 +189,28 @@ body {
   color: var(--textoPrincipal);
 }
 
-.card-notis .accordion-item {
-  color: var(--noti);
-  background-color: transparent;
-  border: none;
-  border-bottom: 1px solid var(--bordesHovers);
+.card-notis .toast {
+background-color: var(--fondo);
+border: 1px solid var(--bordesHovers);
 }
 
-.card-notis .accordion-button {
+.card-notis .toast-header {
   background-color: transparent;
   color: var(--textoPrincipal);
-  font-size: 0.90rem;
-  font-weight: 600;
-  padding: 14px 12px;
+  border-bottom-color:var(--bordesHovers) ;
 }
 
-.card-notis .accordion-button:hover,
-.card-notis .accordion-button:not(.collapsed) {
-  background-color: var(--bordesHovers);
-  color: var(--textoPrincipal);
-  box-shadow: none;
+.card-notis .toast-body{
+  color: var(--textoSecundario);
 }
 
-
-
-.card-notis .badge {
-  font-size: 0.75rem;
-  padding: 4px 8px;
-  align-self: flex-start;
+.card-notis .btn-close{
+  color: var(--textoSecundario);
 }
 
+.card-notis .btn-close{
+  filter: invert(1);
+}
 .contenedor-entero {
   background-color: var(--fondo);
   color: var(--textoPrincipal);
