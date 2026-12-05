@@ -107,37 +107,37 @@ body {
 }
 
 .progress-1 {
-  width: 15.3%;
+  width: 76.5%;
   color: var(--textoPrincipal);
   background-color: var(--principal);
 }
 
 .progress-2 {
-  width: 13%;
+  width: 65%;
   color: var(--textoPrincipal);
   background-color: var(--principal);
 }
 
 .progress-3 {
-  width: 11.2%;
+  width: 56%;
   color: var(--textoPrincipal);
   background-color: var(--principal);
 }
 
 .progress-4 {
-  width: 8.4%;
+  width: 42%;
   color: var(--textoPrincipal);
   background-color: var(--principal);
 }
 
 .progress-5 {
-  width: 7.1%;
+  width: 35.5%;
   color: var(--textoPrincipal);
   background-color: var(--principal);
 }
 
 .progress-6 {
-  width: 6.2%;
+  width: 26.2%;
   color: var(--textoPrincipal);
   background-color: var(--principal);
 }
