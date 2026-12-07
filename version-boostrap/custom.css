@@ -202,6 +202,9 @@ body {
 .notis {
   color: var(--textoPrincipal);
 }
+.card-notis{
+  padding: 20px;
+}
 
 .card-notis .toast {
   background-color: var(--tarjetas);
