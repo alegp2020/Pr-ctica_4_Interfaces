@@ -200,7 +200,10 @@ body {
 }
 
 .notis {
+  background-color: var(--sidebar);
+  border: 1px solid var(--bordesHovers);
   color: var(--textoPrincipal);
+  border-radius: 30px;
 }
 .card-notis{
   padding: 20px;
