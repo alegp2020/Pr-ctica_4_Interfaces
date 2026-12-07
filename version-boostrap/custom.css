@@ -165,6 +165,11 @@ body {
   border: 1px solid var(--bordesHovers);
 }
 
+.badge-tres{
+  background-color: rgba(255, 95, 191, 0.15);
+  color: var(--alertaActiva);
+  border:1px solid var(--alertaActiva);
+}
 .card-text {
   color: var(--textoSecundario);
   font-size: 0.9rem;
