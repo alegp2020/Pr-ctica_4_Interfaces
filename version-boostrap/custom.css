@@ -220,6 +220,9 @@ body {
 .card-notis .toast-body {
   color: var(--textoSecundario);
 }
+.card-notis .toast-header small{
+  color: var(--textoSecundario);
+}
 
 .card-notis .btn-close {
   color: var(--textoSecundario);
