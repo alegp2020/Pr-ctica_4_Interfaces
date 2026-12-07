@@ -165,11 +165,12 @@ body {
   border: 1px solid var(--bordesHovers);
 }
 
-.badge-tres{
+.badge-tres {
   background-color: rgba(255, 95, 191, 0.15);
   color: var(--alertaActiva);
-  border:1px solid var(--alertaActiva);
+  border: 1px solid var(--alertaActiva);
 }
+
 .card-text {
   color: var(--textoSecundario);
   font-size: 0.9rem;
@@ -199,23 +200,33 @@ body {
   color: var(--tasa);
 }
 
-.notis {
+.card-notis {
+  padding: 16px 8px;
   background-color: var(--sidebar);
   border: 1px solid var(--bordesHovers);
   color: var(--textoPrincipal);
   border-radius: 30px;
 }
-.card-notis{
-  padding: 16px 8px;
-}
 
 .card-notis .toast {
   background-color: var(--tarjetas);
-  border: 1px solid var(--bordesHovers);
   color: var(--textoPrincipal);
   border-radius: 14px;
 }
 
+.record-toast{
+  border: 1px solid var(--noti);
+}
+.toast-convocatorias{
+  border: 1px solid var(--tasa);
+}
+
+.toast-crecimiento{
+  border: 1px solid var(--alertaActiva);
+}
+.toast-incidencias{
+  border: 1px solid var(--info);
+}
 .card-notis .toast-header {
   background-color: transparent;
   color: var(--textoPrincipal);
@@ -225,7 +236,8 @@ body {
 .card-notis .toast-body {
   color: var(--textoSecundario);
 }
-.card-notis .toast-header small{
+
+.card-notis .toast-header small {
   color: var(--textoSecundario);
 }
 
@@ -274,7 +286,7 @@ table td {
     height: 100vh;
   }
 
-  .notis{
+  .notis {
     position: sticky;
     top: 0;
     height: 100vh;
