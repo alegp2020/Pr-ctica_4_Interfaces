@@ -44,19 +44,28 @@ body {
   height: 50px;
 }
 
+.tarjeta-alumnos .card-body,
+.tarjeta-exitos .card-body,
+.tarjeta-alertas .card-body {
+  align-items: center;
+}
+
 .tarjeta-alumnos .ic {
   background-color: var(--principal);
   border-radius: 50px;
+  color: var(--fondo);
 }
 
 .tarjeta-exitos .ic {
   background-color: var(--tasa);
   border-radius: 50px;
+  color: var(--fondo);
 }
 
 .tarjeta-alertas .ic {
   background-color: var(--alertaActiva);
   border-radius: 50px;
+  color: var(--fondo);
 }
 
 .sidebar {
@@ -190,27 +199,28 @@ body {
 }
 
 .card-notis .toast {
-background-color: var(--tarjetas);
-border: 1px solid var(--bordesHovers);
+  background-color: var(--tarjetas);
+  border: 1px solid var(--bordesHovers);
 }
 
 .card-notis .toast-header {
   background-color: transparent;
   color: var(--textoPrincipal);
-  border-bottom-color:var(--bordesHovers) ;
+  border-bottom-color: var(--bordesHovers);
 }
 
-.card-notis .toast-body{
+.card-notis .toast-body {
   color: var(--textoSecundario);
 }
 
-.card-notis .btn-close{
+.card-notis .btn-close {
   color: var(--textoSecundario);
 }
 
-.card-notis .btn-close{
+.card-notis .btn-close {
   filter: invert(1);
 }
+
 .contenedor-entero {
   background-color: var(--fondo);
   color: var(--textoPrincipal);
