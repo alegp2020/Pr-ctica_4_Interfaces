@@ -41,7 +41,7 @@
     <div class="bg-fondo">
       <div class="flex min-h-screen flex-wrap">
         <aside
-          class="flex w-full flex-col bg-sidebar p-4 bg-sidebar text-textoPrincipal lg:sticky lg:top-0 lg:h-screen lg:w-2/12"
+          class="flex w-full flex-col bg-sidebar p-4 text-textoPrincipal lg:sticky lg:top-0 lg:h-screen lg:w-2/12"
         >
           <div class="flex items-center">
             <img class="h-12 w-12" src="noctaula-sidebar-pro.svg" alt="" />
@@ -49,40 +49,40 @@
               octAula
             </h2>
           </div>
-          <hr class="my-4 border-t border-texto/25" />
+          <hr class="my-4 border-t border-textoPrincipal/25" />
           <nav class="mt-4 py-2">
             <ul class="flex w-full flex-col gap-2">
               <li>
                 <a
                   class="block px-4 py-2 no-underline hover:rounded-2xl hover:border hover:border-textoSecundario hover:bg-bordesHovers hover:text-textoPrincipal text-textoSecundario"
-                  href=""
+                  href="#"
                   >Sobre FP</a
                 >
               </li>
               <li>
                 <a
                   class="block px-4 py-2 no-underline hover:rounded-2xl hover:border hover:border-textoSecundario hover:bg-bordesHovers hover:text-textoPrincipal text-textoSecundario"
-                  href=""
+                  href="#"
                   >Qué estudiar</a
                 >
               </li>
               <li>
                 <a
                   class="block px-4 py-2 no-underline hover:rounded-2xl hover:border hover:border-textoSecundario hover:bg-bordesHovers hover:text-textoPrincipal text-textoSecundario"
-                  href=""
-                  >Cómo, cúando y dónde estudiar</a
+                  href="#"
+                  >Cómo, cuándo y dónde estudiar</a
                 >
               </li>
             </ul>
           </nav>
           <div class="relative mt-auto flex flex-row items-center">
             <img
-              class="h-16 w-16 rounded-full avatar-img"
+              class="h-16 w-16 rounded-full"
               src="https://github.com/mdo.png"
               alt="mdo"
             />
             <span
-              class="absolute left-10 top:10 h-4 w-4 rounded-2xl border border-white bg-green-600"
+              class="absolute left-10 top-10 h-4 w-4 rounded-2xl border border-white bg-green-600"
             ></span>
             <div class="flex flex-col">
               <h5 class="mb-2 ml-2 text-xl font-medium">Eduardo Pérez</h5>
@@ -90,6 +90,109 @@
             </div>
           </div>
         </aside>
+
+        <main class="w-full lg:w-7/12">
+          <h1
+            class="mb-2 mt-2 flex justify-center text-3xl font-semibold text-textoPrincipal"
+          >
+            Panel de Control Central
+          </h1>
+          <div class="mx-auto mt-4 grid grid-cols-1 gap-4 px-2 lg:grid-cols-3">
+            <div
+              class="flex min-h-36 flex-col items-center justify-between rounded-3xl border border-bordesHovers bg-tarjetas text-textoPrincipal items-center"
+            >
+              <div class="flex flex-col items-center gap-2 p-4">
+                <div
+                  class="flex justify-center rounded-full bg-principal p-2 text-fondo"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="30"
+                    height="30"
+                    fill="currentColor"
+                    class=""
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M1.5 1a.5.5 0 0 0-.5.5v3a.5.5 0 0 1-1 0v-3A1.5 1.5 0 0 1 1.5 0h3a.5.5 0 0 1 0 1zM11 .5a.5.5 0 0 1 .5-.5h3A1.5 1.5 0 0 1 16 1.5v3a.5.5 0 0 1-1 0v-3a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 1-.5-.5M.5 11a.5.5 0 0 1 .5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 1 0 1h-3A1.5 1.5 0 0 1 0 14.5v-3a.5.5 0 0 1 .5-.5m15 0a.5.5 0 0 1 .5.5v3a1.5 1.5 0 0 1-1.5 1.5h-3a.5.5 0 0 1 0-1h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 1 .5-.5"
+                    />
+                    <path
+                      d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm8-9a3 3 0 1 1-6 0 3 3 0 0 1 6 0"
+                    />
+                  </svg>
+                </div>
+                <h5 class="mb-2 text-textoPrincipal font-semibold">
+                  Total Alumnos
+                </h5>
+                <p class="text-3xl font-bold text-principal">75.383</p>
+              </div>
+            </div>
+
+            <div
+              class="flex min-h-36 flex-col items-center justify-between rounded-3xl border border-bordesHovers bg-tarjetas text-textoPrincipal"
+            >
+              <div class="flex flex-col items-center gap-2 p-4">
+                <div
+                  class="flex justify-center rounded-full bg-tasa p-2 text-fondo"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="30"
+                    height="30"
+                    fill="currentColor"
+                    class=""
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M0 0h1v15h15v1H0zm10 3.5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0V4.9l-3.613 4.417a.5.5 0 0 1-.74.037L7.06 6.767l-3.656 5.027a.5.5 0 0 1-.808-.588l4-5.5a.5.5 0 0 1 .758-.06l2.609 2.61L13.445 4H10.5a.5.5 0 0 1-.5-.5"
+                    />
+                  </svg>
+                </div>
+                <h5 class="mb-2 text-textoPrincipal font-semibold">
+                  Tasa de Éxito
+                </h5>
+                <p class="text-3xl font-bold text-tasa">60,03%</p>
+              </div>
+            </div>
+
+            <div
+              class="flex min-h-36 flex-col items-center justify-between rounded-3xl border border-bordesHovers bg-tarjetas text-textoPrincipal"
+            >
+              <div class="flex flex-col items-center gap-2 p-4">
+                <div
+                  class="flex flex-justify-center rounded-full bg-alertaActiva p-2 text-fondo"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="30"
+                    height="30"
+                    fill="currentColor"
+                    class=""
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M6.95.435c.58-.58 1.52-.58 2.1 0l6.515 6.516c.58.58.58 1.519 0 2.098L9.05 15.565c-.58.58-1.519.58-2.098 0L.435 9.05a1.48 1.48 0 0 1 0-2.098zm1.4.7a.495.495 0 0 0-.7 0L1.134 7.65a.495.495 0 0 0 0 .7l6.516 6.516a.495.495 0 0 0 .7 0l6.516-6.516a.495.495 0 0 0 0-.7L8.35 1.134z"
+                    />
+                    <path
+                      d="M7.002 11a1 1 0 1 1 2 0 1 1 0 0 1-2 0M7.1 4.995a.905.905 0 1 1 1.8 0l-.35 3.507a.552.552 0 0 1-1.1 0z"
+                    />
+                  </svg>
+                </div>
+                <h5 class="mb-2 text-textoPrincipal font-semibold">
+                  Alertas Activas
+                </h5>
+                <div class="flex flex-row items-center gap-2">
+                  <p class="text-3xl font-bold text-alertaActiva">50</p>
+                  <span
+                    class="rounded-full border border-alertActiva bg-alertaActiva/20 px-2.5 py-1 text-xs font-bold text-alertaActiva"
+                    >Alertas Importantes</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
       </div>
     </div>
   </body>
