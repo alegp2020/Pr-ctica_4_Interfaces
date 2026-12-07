@@ -273,4 +273,10 @@ table td {
   .sidebar {
     height: 100vh;
   }
+
+  .notis{
+    position: sticky;
+    top: 0;
+    height: 100vh;
+  }
 }
