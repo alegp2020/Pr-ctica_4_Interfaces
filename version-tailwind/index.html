@@ -12,6 +12,85 @@
     />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="shortcut icon" href="favicon-pro.ico" type="image/x-icon" />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              fondo: "#05040f",
+              sidebar: "#120e36",
+              tarjetas: "#171244",
+              bordesHovers: "#3b2d8f",
+              principal: "#a77bff",
+              tasa: "#2ff5d0",
+              noti: "#ffd166",
+              alertaActiva: "#ff5fbf",
+              info: "#8fb4ff",
+              textoPrincipal: "#f4f2ff",
+              textoSecundario: "#b8b3d9",
+            },
+            fontFamily: {
+              sans: ["Schibsted Grotesk", sans - serif],
+            },
+          },
+        },
+      };
+    </script>
   </head>
-  <body></body>
+  <body class="bg-fondo font-sans text-textoPrincipal">
+    <div class="bg-fondo">
+      <div class="flex min-h-screen flex-wrap">
+        <aside
+          class="flex w-full flex-col bg-sidebar p-4 bg-sidebar text-textoPrincipal lg:sticky lg:top-0 lg:h-screen lg:w-2/12"
+        >
+          <div class="flex items-center">
+            <img class="h-12 w-12" src="noctaula-sidebar-pro.svg" alt="" />
+            <h2 class="mb-2 ml-2 text-3xl font-medium text-textoPrincipal">
+              octAula
+            </h2>
+          </div>
+          <hr class="my-4 border-t border-texto/25" />
+          <nav class="mt-4 py-2">
+            <ul class="flex w-full flex-col gap-2">
+              <li>
+                <a
+                  class="block px-4 py-2 no-underline hover:rounded-2xl hover:border hover:border-textoSecundario hover:bg-bordesHovers hover:text-textoPrincipal text-textoSecundario"
+                  href=""
+                  >Sobre FP</a
+                >
+              </li>
+              <li>
+                <a
+                  class="block px-4 py-2 no-underline hover:rounded-2xl hover:border hover:border-textoSecundario hover:bg-bordesHovers hover:text-textoPrincipal text-textoSecundario"
+                  href=""
+                  >Qué estudiar</a
+                >
+              </li>
+              <li>
+                <a
+                  class="block px-4 py-2 no-underline hover:rounded-2xl hover:border hover:border-textoSecundario hover:bg-bordesHovers hover:text-textoPrincipal text-textoSecundario"
+                  href=""
+                  >Cómo, cúando y dónde estudiar</a
+                >
+              </li>
+            </ul>
+          </nav>
+          <div class="relative mt-auto flex flex-row items-center">
+            <img
+              class="h-16 w-16 rounded-full avatar-img"
+              src="https://github.com/mdo.png"
+              alt="mdo"
+            />
+            <span
+              class="absolute left-10 top:10 h-4 w-4 rounded-2xl border border-white bg-green-600"
+            ></span>
+            <div class="flex flex-col">
+                <h5 class="mb-2 ml-2 text-xl font-medium">Eduardo Pérez</h5>
+                <small class="ml-2 text-sm text-green-600">Conectado</small>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </body>
 </html>
