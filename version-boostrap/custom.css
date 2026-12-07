@@ -209,6 +209,8 @@ body {
 .card-notis .toast {
   background-color: var(--tarjetas);
   border: 1px solid var(--bordesHovers);
+  color: var(--textoPrincipal);
+  border-radius: 14px;
 }
 
 .card-notis .toast-header {
