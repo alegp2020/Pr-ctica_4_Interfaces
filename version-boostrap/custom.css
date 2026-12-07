@@ -216,9 +216,25 @@ body {
 
 .card-notis .toast {
   background-color: var(--tarjetas);
-  color: var(--textoPrincipal);
+  color: var(--noti);
   border-radius: 14px;
 }
+
+.card-notis .toast{
+  color: var(--noti);
+}
+.card-notis .toast:nth-of-type(2){
+  color: var(--tasa);
+}
+
+.card-notis .toast:nth-of-type(3){
+  color: var(--alertaActiva);
+}
+
+.card-notis .toast:nth-of-type(4){
+  color: var(--info);
+}
+
 
 .record-toast{
   border: 1px solid var(--noti);
@@ -235,7 +251,7 @@ body {
 }
 .card-notis .toast-header {
   background-color: transparent;
-  color: var(--textoPrincipal);
+  color: inherit;
   border-bottom-color: var(--bordesHovers);
 }
 
