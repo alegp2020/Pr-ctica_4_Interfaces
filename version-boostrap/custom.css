@@ -190,7 +190,7 @@ body {
 }
 
 .card-notis .toast {
-background-color: var(--fondo);
+background-color: var(--tarjetas);
 border: 1px solid var(--bordesHovers);
 }
 
