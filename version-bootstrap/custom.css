@@ -303,6 +303,12 @@ table td {
   border-bottom: 1px solid var(--bordesHovers);
 }
 
+.tabla td:hover {
+  background-color: var(--bordesHovers);
+  color: var(--textoPrincipal);
+}
+
+
 @media (min-width: 992px) {
   .sidebar {
     height: 100vh;
